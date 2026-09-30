@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HW:Website</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> 
+    <link rel="stylesheet" href="flexcards.css">
+</head>
+<body>
+  <div class="bg-slate-950 border-b border-slate-800 p-4">
+    <h1 class="text-center text-3xl font-black uppercase tracking-wider text-emerald-400">Neymar Jr</h1>
+    <div class="flex justify-between items-center p-3 max-w-7xl mx-auto flex-wrap gap-2">
+      <div class="flex-shrink-0">
+        <img src="R.jpg" alt="Logo" class="h-30 object-contain rounded-full"/>
+      </div>
+      
+      <div class="flex flex-wrap justify-center items-center gap-4 md:gap-5 text-sm md:text-base font-semibold uppercase tracking-wide">
+        <a href="Watch.html" class="text-slate-300">Home</a>
+        <a href="Watch.html" class="text-slate-300">Achievements</a>
+        <a href="Watch.html" class="text-slate-300">Biography</a>
+        <a href="Watch.html" class="text-slate-300">Family</a>
+        <a href="Watch.html" class="text-slate-300">Fun Facts</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="relative min-h-screen bg-cover bg-center  flex items-center">
+    <div class="absolute inset-0 w-full h-full z-0">
+        <img src="neyy.jpg" class="w-full h-full object-cover">
+        <div class="absolute inset-0 "></div>
+    </div>
+  
+    <div class="relative z-20 max-w-7xl mx-auto px-6 py-5 md:py-11 w-full">
+     <div class="max-w-xl space-y-2">
+        <h1 class="text-left text-4xl font-extrabold text-emerald-400">The King of Brazil</h1>
+        <p class="text-slate-200 text-lg leading-relaxed">Brazil's all-time top goal scorer. Neymar possessed unmatched flair and brought Joga Bonito to the world stage.</p>
+     </div>
+    </div>
+  </div>
+
+  <div class="bg-slate-950 w-full py-16 px-4">
+    <h2 class="text-center text-3xl font-bold  text-emerald-400 mb-10">THE CAREER</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-content">
+          <h3>The Rise of Neymar</h3>
+          <p>Neymar was a teenager dominating the Brazilian League at Santos FC. Later, he went to Barcelona to dominate the Spanish league and win trebles.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>The Unexpected</h3>
+          <p>After a good season with Barcelona, Neymar suddenly signs with PSG for a record breaking deal of $222 Mil to join the French League.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-content">
+          <h3>The Finale</h3>
+          <p>After becoming washed, Neymar signs with Al-Hilal and joins the Saudi League.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="bg-slate-900 border-t border-slate-800 w-full py-12 px-4">
+    <div class="max-w-md mx-auto p-6 rounded-xl border border-slate-800 mb-8">
+      <h2 class="text-center text-xl font-bold text-white mb-4">Neymar Fan Vote</h2>
+      
+      <form id="vote-form" class="flex flex-col gap-5">
+        <input type="text" id="name" class="w-full bg-slate-900 border border-white rounded px-3 py-2 text-white text-sm" placeholder="Your Name" >
+        
+        <select id="vote" class="w-full bg-slate-900 border border-white rounded px-3 py-2 text-slate-300 text-sm" required>
+          <option value="" disabled selected>Select your favorite era</option>
+          <option value="Santos FC">Santos FC</option>
+          <option value="FC Barcelona">FC Barcelona</option>
+          <option value="PSG">PSG</option>
+          <option value="Brazil National Team">Brazil National Team</option>
+        </select>
+        
+        <button type="submit" class="w-full bg-emerald-500 text-slate-950 font-bold py-2   cursor-pointer text-sm uppercase tracking-wider">
+          Vote
+        </button>
+      </form>
+
+      <p id="vote-message" class="text-center text-amber-400 font-medium text-sm mt-4"></p>
+    </div>
+
+    <footer>
+      <h3 class="text-center font-serif text-lg text-slate-400">Creator of this Site:</h3>
+      <p class="text-center text-amber-400 font-bold text-xl">Aarush Jakkilinki</p>
+    </footer>
+  </div>
+
+  <script>
+  const form = document.getElementById("vote-form");
+  form.addEventListener("submit", function(event) { 
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const era = document.getElementById("vote").value;
+      alert( name + " voted for " + era + ".");   
+  }); 
+</script>
+
+</body>
+</html>
